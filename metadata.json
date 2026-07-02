@@ -1,0 +1,6 @@
+{
+  "name": "Aether Ink Studio",
+  "description": "Estúdio de tatuagem avante-garde com design generativo IA e portfólio de alta fidelidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

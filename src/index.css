@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", sans-serif;
+  --font-display: "Syne", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-primary: #ffb1c3;
+  --color-brand-on-primary: #66002c;
+  --color-brand-primary-container: #ff4b89;
+  --color-brand-on-primary-container: #590026;
+  --color-brand-secondary: #d3fbff;
+  --color-brand-on-secondary: #00363a;
+  --color-brand-secondary-fixed: #7df4ff;
+  --color-brand-secondary-fixed-dim: #00dbe9;
+  --color-brand-tertiary: #d1bcff;
+  --color-brand-tertiary-fixed-dim: #d1bcff;
+  --color-brand-background: #131318;
+  --color-brand-surface: #131318;
+  --color-brand-surface-dim: #131318;
+  --color-brand-surface-bright: #39383e;
+  --color-brand-surface-lowest: #0e0e13;
+  --color-brand-surface-low: #1b1b20;
+  --color-brand-surface-container: #1f1f25;
+  --color-brand-surface-high: #2a292f;
+  --color-brand-surface-highest: #35343a;
+  --color-brand-on-surface: #e4e1e9;
+  --color-brand-on-surface-variant: #e5bcc4;
+  --color-brand-outline: #ac878f;
+  --color-brand-outline-variant: #5c3f45;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-panel-elevated {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(40px);
+    -webkit-backdrop-filter: blur(40px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .ink-card-image {
+    filter: grayscale(1) contrast(1.2);
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .ink-card:hover .ink-card-image {
+    filter: grayscale(0) contrast(1);
+    transform: scale(1.05);
+  }
+}
+
+body {
+  background-color: #131318;
+  color: #e4e1e9;
+  overflow-x: hidden;
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0e0e13;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 177, 195, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 177, 195, 0.4);
+}
